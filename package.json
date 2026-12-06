@@ -1,0 +1,44 @@
+{
+  "name": "quan-ly-chi-phi-thi-cong",
+  "productName": "QuanLyChiPhiThiCong",
+  "version": "0.1.0",
+  "description": "Phần mềm quản lý chi phí dự án thi công (bản demo, chạy offline)",
+  "main": "./out/main/index.js",
+  "author": "Vanthai90",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vanthaibkhn/vietgrow.git"
+  },
+  "private": true,
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "tsx scripts/smoke-test.ts",
+    "dist:win": "electron-vite build && electron-builder --win --x64 --publish never",
+    "dist:dir": "electron-vite build && electron-builder --dir --publish never"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "sql.js": "^1.12.0"
+  },
+  "devDependencies": {
+    "@fontsource/be-vietnam-pro": "^5.1.0",
+    "@fontsource/chakra-petch": "^5.1.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/sql.js": "^1.4.9",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "electron-vite": "^2.3.0",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11"
+  }
+}
